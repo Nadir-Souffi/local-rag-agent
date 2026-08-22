@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables & API Keys
+.env
+
+# Vector Databases & Local Indexes
+chroma_db/
+faiss_index/
+.vectorstore/
+
+# IDE files
+.vscode/
+.idea/
